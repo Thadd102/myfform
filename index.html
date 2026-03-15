@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>intro to HTML form</title>
+</head>
+
+<body>
+    <!-- form element -->
+    <form action="" method="post" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <td>FIRST NAME:</td>
+                <td>
+                    <input type="text" placeholder="Enter your name" name="fname" value="" id="name">
+                </td>
+            </tr>
+            <tr>
+                <td>LAST NAME:</td>
+                <td>
+                    <input type="text" placeholder="Last name" name="cname" value="Okeafor" readonly id="last">
+                </td>
+            </tr>
+
+            <tr>
+                <td>ADDRESS:</td>
+                <td>
+                    <input type="text" name="address" placeholder="Enter address" value="1 Nnamani street" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>D.O.B:</td>
+                <td>
+                    <input type="date" name="dob">
+                </td>
+            </tr>
+            <tr>
+                <td>ACC NO:</td>
+                <td>
+                    <input type="number" name="action" placeholder="Enter acc. no" min="0" max="9999999999">
+                </td>
+            </tr>
+
+            <tr>
+                <td>GENDER:</td>
+                <td>
+                    <input type="radio" name="gender" id="male" value="male">Male
+                    <input type="radio" name="gender" id="Female" value="female">Female
+
+                </td>
+            </tr>
+            <tr>
+                <td>MARITAL STATUS:</td>
+
+                <td>
+                    <select name="marital" id="marital">
+                        <option value="">Select marital status</option>
+                        <option value="single">Single</option>
+                        <option value="">Married</option>
+                        <option value="">Divorced</option>
+                        <option value="">Widowed</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>UPLOAD CV:</td>
+                <td>
+                    <input type="file" name="cv" id="cv">
+                </td>
+            </tr>
+            <tr>
+                <td>PROFILE PHOTO:</td>
+                <td>
+                    <input type="file" name="photo" id="photo">
+                </td>
+            </tr>
+            <tr>
+                <td>EMAIL:</td>
+                <td>
+                    <input type="email" name="email" id="email" placeholder="enter email address">
+                </td>
+            </tr>
+            <tr>
+                <td>PHONE:</td>
+                <td>
+                    <input type="tel" name="email" id="tel" placeholder="enter phone no.">
+                </td>
+            </tr>
+            <tr>
+                <td>BOOK DATE:</td>
+                <td>
+                    <input type="datetime-local" name="book_date" id="#">
+                </td>
+            </tr>
+            <tr>
+                <td>DESCRIBE:</td>
+                <td>
+                    <textarea name="mydescription" id="#" cols="40" rows="10"
+                        placeholder="write your message here..."></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>NATIONALITY:</td>
+                <td>
+                    <input type="text" name="nationality" placeholder="select country of origin" list="country">
+                    <datalist id="country">
+                        <option value="Algeria">Algeria</option>
+                        <option value="Nigeria">Nigeria</option>
+                        <option value="Ghana">Ghana</option>
+                        <option value="Cameroon">Cameroon</option>
+                        <option value="Morocco">Morocco</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="angola">angola</option>
+                        <option value="Brazil">Brazil</option>
+                        <option value="Tunisia">Tunisia</option>
+                    </datalist>
+                </td>
+            </tr>
+
+            <tr>
+                <td>PROFESSION</td>
+                <td>
+                    <input type="text" name="#" id="#" placeholder="enter profession" hidden>
+                </td>
+            </tr>
+            <tr>
+                <td>HOBBIES:</td>
+                <td>
+
+                    <input type="checkbox" name="dancing" id="Dancing" value="Dancing">Dancing
+                    <input type="checkbox" name="cooking" id="Cooking" value="Cooking">Cooking
+                    <input type="checkbox" name="traveling" id="Traveling" value="Traveling">Traveling
+                    <input type="checkbox" name="Sport" id="Sport" value="Sport">Sport <br>
+                    <input type="checkbox" name="Reading" id="Singing" value="Singing">Singing
+                    <input type="checkbox" name="Singing" id="Singing" value="Singing">Singing
+                    <input type="checkbox" name="Praying" id="Praying" value="Praying">Praying
+                    <input type="checkbox" name="Calculating" id="Calculating" value="Calculating">Calculating
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="agree" id="agree">
+                    I agree on the <a href="#">terms and conditions </a> of your services
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <button type="reset" title="reset">Reset</button>
+                    <button type="submit" name="submit" title="submit">submit</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+
+</html>
